@@ -39,7 +39,7 @@ Top-algorithm-set is a tool-set of data mining algorithm.If you are a java devel
 [4]: https://github.com/ineedahouse/top-algorithm-set/wiki/matrix
 [5]: https://github.com/ineedahouse/top-algorithm-set/wiki/bpnn_BPNeuralNetwork
 [6]: https://github.com/ineedahouse/top-algorithm-set/wiki/knn
-[7]: https://github.com/ineedahouse/top-algorithm-set/wiki/utils_index
+[7]: https://github.com/ineedahouse/top-algorithm-set/wiki/utils_Index
 
 ### *License*
 
