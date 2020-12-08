@@ -57,7 +57,7 @@ Matrix classify(Matrix input, Matrix dataSet, Matrix labels, int k)
 
 [3]:https://github.com/ineedahouse/top-algorithm-set-doc/blob/master/doc/knn/testData.csv
 
-[4]:https://github.com/ineedahouse/top-algorithm-set-doc/blob/master/doc/knn/knnTest.java
+[4]:https://github.com/ineedahouse/top-algorithm-set/blob/dev/src/test/java/com/top/knn/knnTest.java
 
 
 
