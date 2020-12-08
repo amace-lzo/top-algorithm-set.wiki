@@ -65,7 +65,7 @@ Matrix trainSet = new Matrix(trainArray);
 
 注：`trainArray`为`double[][]`类型，包括`Input`与`Output`信息，Matrix详见[Matrix-Doc][1]
 
-[1]: https://github.com/ineedahouse/top-algorithm-set-doc/blob/master/doc/Matrix/Matrix.md
+[1]: https://github.com/ineedahouse/top-algorithm-set/wiki/matrix
 
 5.训练BP神经网络
 
