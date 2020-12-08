@@ -41,7 +41,7 @@ Top-algorithm-set是一个简易轻量数据的数据挖掘算法工具集。如
 [4]: https://github.com/ineedahouse/top-algorithm-set/wiki/matrix
 [5]: https://github.com/ineedahouse/top-algorithm-set/wiki/bpnn_BPNeuralNetwork
 [6]: https://github.com/ineedahouse/top-algorithm-set/wiki/knn
-[7]: https://github.com/ineedahouse/top-algorithm-set/wiki/utils_index
+[7]: https://github.com/ineedahouse/top-algorithm-set/wiki/utils_Index
 
 ### *许可*
 
