@@ -108,7 +108,7 @@ Matrix result = factory.computeBP(bpModel, testSet);
 
 [3]:https://github.com/ineedahouse/top-algorithm-set-doc/blob/master/doc/bpnn/testData.csv
 
-[4]:https://github.com/ineedahouse/top-algorithm-set/blob/dev/src/test/java/com/top/bpnn/bpnnTest
+[4]:https://github.com/ineedahouse/top-algorithm-set/blob/dev/src/test/java/com/top/bpnn/bpnnTest.java
 
 注：测试源码中使用了javacsv jar包，可直接从maven中引入
 
