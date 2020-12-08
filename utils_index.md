@@ -5,8 +5,8 @@
 - [序列化工具类][3]
 - [Double工具类][4]
 
-[1]: https://github.com/ineedahouse/top-algorithm-set-doc/blob/master/doc/utils/CsvUtil.md
-[2]: https://github.com/ineedahouse/top-algorithm-set-doc/blob/master/doc/utils/MatrixUtil.md
-[3]: https://github.com/ineedahouse/top-algorithm-set-doc/blob/master/doc/utils/SerializationUtil.md
-[4]: https://github.com/ineedahouse/top-algorithm-set-doc/blob/master/doc/utils/DoubleUtil.md
+[1]: https://github.com/ineedahouse/top-algorithm-set/wiki/utils_CsvUtil
+[2]: https://github.com/ineedahouse/top-algorithm-set/wiki/utils_MatrixUtil
+[3]: https://github.com/ineedahouse/top-algorithm-set/wiki/utils_SerializationUtil
+[4]: https://github.com/ineedahouse/top-algorithm-set/wiki/utils_DoubleUtil
 
